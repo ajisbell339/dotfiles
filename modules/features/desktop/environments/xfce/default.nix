@@ -19,7 +19,6 @@
 			xcolor
 			xdo
 			xdotool
-			zuki-themes
 			thunar-archive-plugin
 			thunar-media-tags-plugin
 			thunar-volman

@@ -1,5 +1,5 @@
 {pkgs, ...}: {
-    flake.nixosModules.bluetooth = _: {
+    flake.nixosModules.bluetooth = {pkgs, ...}: {
         hardware.bluetooth = {
             enable = true;
             powerOnBoot = true;
