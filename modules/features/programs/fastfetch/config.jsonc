@@ -1,0 +1,80 @@
+// Generated with Fastfetch Config Editor
+{
+  "$schema": "https://raw.githubusercontent.com/fastfetch-cli/fastfetch/refs/heads/dev/doc/json_schema.json",
+  "general": {},
+  "display": {
+    "separator": " -> "
+  },
+
+  "logo": {
+      "position": "top"
+  },
+
+  "modules": [
+    {
+      "type": "kernel",
+      "key": "{icon} Kernel",
+      "keyColor": "blue"
+    },
+    {
+      "type": "os",
+      "key": "{icon} OS",
+      "keyColor": "blue"
+    },
+    {
+      "type": "cpu",
+      "key": "{icon} CPU",
+      "keyColor": "green"
+    },
+    {
+      "type": "gpu",
+      "key": "{icon} GPU",
+      "keyColor": "green"
+    },
+    {
+      "type": "memory",
+      "key": "{icon} Mem",
+      "keyColor": "green"
+    },
+    {
+      "type": "disk",
+      "key": "{icon} Disk",
+      "keyColor": "green"
+    },
+    {
+      "type": "de",
+      "key": "{icon} DE",
+      "keyColor": "red"
+    },
+    {
+      "type": "wm",
+      "key": " WM",
+      "keyColor": "red"
+    },
+    {
+      "type": "lm",
+      "key": "{icon} LM",
+      "keyColor": "red"
+    },
+    {
+      "type": "terminal",
+      "key": "{icon} Term",
+      "keyColor": "red"
+    },
+    {
+      "type": "shell",
+      "key": "{icon} Shell",
+      "keyColor": "red"
+    },
+    {
+      "type": "editor",
+      "key": " Editor",
+      "keyColor": "yellow"
+    },
+    {
+      "type": "font",
+      "key": " Font",
+      "keyColor": "yellow"
+    }
+  ]
+}

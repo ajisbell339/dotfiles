@@ -1,0 +1,27 @@
+[window]
+
+opacity = 0.95
+dynamic_title = false
+padding.x = 10
+padding.y = 10
+dynamic_padding = true
+
+[colors]
+
+transparent_background_colors = true
+
+[font]
+builtin_box_drawing = true
+
+[font.normal]
+family = "JetBrains Mono"
+style = "Normal"
+
+[font.bold]
+style = "Bold"
+
+[font.italic]
+style = "Italic"
+
+[font.bold_italic]
+style = "Bold Italic"
