@@ -9,6 +9,7 @@
     flake.homeModules.potato = {
         imports = [
             # imports here
+            self.homeModules.xfce
         ];
 
         programs.home-manager.enable = true;

@@ -10,7 +10,7 @@
     modules = [
       ./_hardware-configuration.nix
       self.nixosModules.base
-      self.nixosModules.workstation
+      self.nixosModules.potato
       self.nixosModules.austin
 
       ({ pkgs, ... }: {
@@ -18,7 +18,7 @@
           imports = [
             self.homeModules.austin
             self.homeModules.base
-            self.homeModules.workstation
+            self.homeModules.potato
             self.homeModules.neovim
           ];
         };
