@@ -31,13 +31,17 @@
 
     programs.thunar = {
       enable = true;
+      plugins = with pkgs.xfce; [
+        thunar-archive-plugin
+        thunar-volman
+      ];
     };
 
   };
 
   flake.homeModules.xfce = { pkgs, ... }: {
     imports = [
-        self.homeModules.xconf
+      self.homeModules.xconf
     ];
     gtk = {
       enable = true;
