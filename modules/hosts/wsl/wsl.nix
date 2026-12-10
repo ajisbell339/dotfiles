@@ -35,9 +35,9 @@
 
             programs.git.settings.user.email = "ajisbell339@protonmail.com";
 
-            #home.sessionPath = [
-            #  "$HOME/"
-            #];
+            home.sessionPath = [
+              "$HOME/Austin"
+            ];
 
             home.username = "austin";
             home.homeDirectory = "/home/austin";
