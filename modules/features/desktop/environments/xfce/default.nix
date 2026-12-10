@@ -22,6 +22,7 @@
 			thunar-archive-plugin
 			thunar-media-tags-plugin
 			thunar-volman
+            xfce4-whiskermenu-plugin
 		];
 
 		programs.thunar = {

@@ -19,6 +19,7 @@
                 nfu = "sudo nix flake update";
                 nrs = "sudo nixos-rebuild switch --flake";
                 btw = "fastfetch";
+                lg = "lazygit";
 	    };
 	};
     };
