@@ -36,6 +36,13 @@
           "xfce/custom/<Super>f" = "maximize_window_key";
           "xfwm4/custom/<Super>q" = "close_window_key";
         };
+        xfce4-power-manager = {
+            "xfce4-power-manager/inactivity-on-battery" = 20;
+        };
+        xfce4-screensaver = {
+            "saver/enabled" = false;
+            "saver/mode" = 0;
+        };
         xsettings = {
           "Net/ThemeName" = "Adwaita-dark";
           "Net/IconThemeName" = "elementary-xfce-dark";
