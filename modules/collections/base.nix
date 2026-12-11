@@ -21,6 +21,7 @@
       self.homeModules.web-apps
       self.homeModules.languages
       self.homeModules.git
+      self.homeModules.freeshow
     ];
 
     programs.home-manager.enable = true;
