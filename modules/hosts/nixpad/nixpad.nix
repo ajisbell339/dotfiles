@@ -29,6 +29,7 @@
 
         environment.systemPackages = with pkgs; [
           # example
+          brave
         ];
 
         system.stateVersion = "26.11";
