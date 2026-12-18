@@ -4,7 +4,7 @@
     {
       xfconf.enable = true;
 
-      # xconf-query -l
+      # xfconf-query -l
       xfconf.settings = {
         keyboards = {
           "Default/KeyRepeat/Delay" = 200;
@@ -35,6 +35,10 @@
           "xfwm4/custom/<Super>l" = "next_workspace_key";
           "xfce/custom/<Super>f" = "maximize_window_key";
           "xfwm4/custom/<Super>q" = "close_window_key";
+        };
+        xfce4-panel = {
+            "plugins/plugin-4/numbering" = false;
+            "plugins/plugin-4/miniature-view" = false;
         };
         xfce4-power-manager = {
             "xfce4-power-manager/inactivity-on-battery" = 20;
