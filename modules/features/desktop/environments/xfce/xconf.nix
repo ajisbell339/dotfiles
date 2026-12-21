@@ -37,15 +37,15 @@
           "xfwm4/custom/<Super>q" = "close_window_key";
         };
         xfce4-panel = {
-            "plugins/plugin-4/numbering" = false;
-            "plugins/plugin-4/miniature-view" = false;
+          "plugins/plugin-4/numbering" = false;
+          "plugins/plugin-4/miniature-view" = false;
         };
         xfce4-power-manager = {
-            "xfce4-power-manager/inactivity-on-battery" = 20;
+          "xfce4-power-manager/inactivity-on-battery" = 20;
         };
         xfce4-screensaver = {
-            "saver/enabled" = false;
-            "saver/mode" = 0;
+          "saver/enabled" = false;
+          "saver/mode" = 0;
         };
         xsettings = {
           "Net/ThemeName" = "Adwaita-dark";
@@ -59,7 +59,13 @@
           "general/borderless_maximize" = true;
           "general/theme" = "Default";
           "general/workspace_count" = 5;
-          "general/workspace_names" = "[1,2,3,4,5]";
+          "general/workspace_names" = [
+            "1"
+            "2"
+            "3"
+            "4"
+            "5"
+          ];
         };
       };
     };
