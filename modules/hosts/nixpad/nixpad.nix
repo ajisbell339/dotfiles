@@ -2,8 +2,7 @@
   self,
   mkNixosSystem,
   ...
-}:
-{
+}: {
   flake.nixosConfigurations.nixpad = mkNixosSystem {
     system = "x86_64-linux";
 
@@ -14,7 +13,7 @@
       self.nixosModules.laptop
       self.nixosModules.austin
 
-      ({ pkgs, ... }: {
+      ({pkgs, ...}: {
         home-manager.users.austin = {
           imports = [
             self.homeModules.austin

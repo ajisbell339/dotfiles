@@ -3,6 +3,7 @@
     imports = [
       self.nixosModules.networkmanager
       self.nixosModules.localsend
+      self.nixosModules.vpn
     ];
   };
 

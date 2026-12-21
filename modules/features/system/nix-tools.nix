@@ -13,6 +13,7 @@
       direnv = {
         enable = true; # shell extension, can load/unload environment variables depending on the current directory
         nix-direnv.enable = true;
+        enableZshIntegration = true;
       };
     };
 
