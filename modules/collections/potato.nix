@@ -1,4 +1,5 @@
 {self, ...}: {
+    # Modules to import for weaker systems
     flake.nixosModules.potato = {
         imports = [
             self.nixosModules.xfce

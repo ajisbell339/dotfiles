@@ -9,6 +9,7 @@
       enable = true;
       packages = [
         "com.yacreader.YACReader"
+        "org.xiphos.Xiphos"
       ];
     };
   };

@@ -1,4 +1,5 @@
 { self, ... }: {
+  # Basic modules that every system should have to function
   flake.nixosModules.base = {
     imports = [
       self.nixosModules.system
@@ -16,7 +17,6 @@
       self.homeModules.cli
       self.homeModules.zsh
       self.homeModules.neovim
-      self.homeModules.nix
       self.homeModules.networking
       self.homeModules.web-apps
       self.homeModules.languages

@@ -1,5 +1,5 @@
 {
-	flake.nixosModules.shell = _: {
-		programs.zsh.enable = true;
-	};
+  flake.nixosModules.shell = _: {
+    programs.zsh.enable = true;
+  };
 }

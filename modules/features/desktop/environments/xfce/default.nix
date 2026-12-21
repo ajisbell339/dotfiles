@@ -44,14 +44,14 @@
       self.homeModules.xconf
     ];
     gtk = {
-      enable = true;
+      enable = true; # gtk manages UI elements
       iconTheme = {
         name = "elementary-Xfce-dark";
         package = pkgs.elementary-xfce-icon-theme;
       };
     };
 
-    programs.gpg.enable = true;
+    programs.gpg.enable = true; # key management
     services.gpg-agent.enable = true;
   };
 }

@@ -1,4 +1,5 @@
 {self, ...}: {
+    # Modules specific for laptops
     flake.nixosModules.laptop = {
         imports = [
             self.nixosModules.backlight

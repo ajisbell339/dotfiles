@@ -1,4 +1,5 @@
 { self, ... }: {
+  # Modules to import on WSL
   flake.nixosModules.wsl = {
     imports = [
       self.nixosModules.localsend

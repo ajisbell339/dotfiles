@@ -5,9 +5,6 @@
       powerManagement.enable = true;
 
       services = {
-      #  tlp = {
-      #    enable = true;
-      #  };
         power-profiles-daemon.enable = true;
         upower.enable = true;
       };

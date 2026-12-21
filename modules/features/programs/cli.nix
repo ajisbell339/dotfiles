@@ -15,17 +15,17 @@
     ];
 
     programs = {
-      btop.enable = true;
+      btop.enable = true; # system monitor
       fzf = {
-        enable = true;
+        enable = true; # fuzzy finder
         enableZshIntegration = config.programs.zsh.enable;
       };
       eza = {
-        enable = true;
+        enable = true; # better ls
         enableZshIntegration = config.programs.zsh.enable;
       };
       yazi = {
-        enable = true;
+        enable = true; # TUI file manager
         settings = {
           mgr = {
             show_hidden = true;
@@ -33,8 +33,8 @@
           };
         };
       };
-      bat.enable = true;
-      yt-dlp.enable = true;
+      bat.enable = true; # better cat
+      yt-dlp.enable = true; # video downloader
     };
   };
 }

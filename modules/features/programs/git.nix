@@ -15,7 +15,7 @@
 
       # When you install on a new machine, run `gh auth login` to connect to your GitHub account
       gh = {
-        enable = true;
+        enable = true; # GitHub CLI tool
         gitCredentialHelper.enable = true;
       };
 

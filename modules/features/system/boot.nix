@@ -1,12 +1,12 @@
 {
-	flake.nixosModules.boot = {pkgs, ...}: {
-		boot.loader = {
-			systemd-boot.enable = true;
-			efi.canTouchEfiVariables = true;
-		};
+  flake.nixosModules.boot = { pkgs, ... }: {
+    boot.loader = {
+      systemd-boot.enable = true;
+      efi.canTouchEfiVariables = true;
+    };
 
-		environment.systemPackages = with pkgs; [
-			efibootmgr
-		];
-	};
+    environment.systemPackages = with pkgs; [
+      efibootmgr
+    ];
+  };
 }

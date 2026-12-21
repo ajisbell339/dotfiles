@@ -1,23 +1,25 @@
 {
-	flake.nixosModules.nix-tools = {pkgs, ...}: {
-		programs = {
-			nh = {
-				enable = true;
-				flake = "~/dotfiles";
-			};
+  flake.nixosModules.nix-tools = { pkgs, ... }: {
+    programs = {
+      nh = {
+        enable = true; # nix command helper
+        flake = "~/dotfiles";
+        clean.enable = true;
+        clean.extraArgs = "--keep-since 4d --keep 3";
+      };
 
-			nix-ld.enable = true;
+      nix-ld.enable = true; # Run unpatched dynamic binaries on NixOS.
 
-			direnv = {
-				enable = true;
-				nix-direnv.enable = true;
-			};
-		};
+      direnv = {
+        enable = true; # shell extension, can load/unload environment variables depending on the current directory
+        nix-direnv.enable = true;
+      };
+    };
 
-		environment.systemPackages = with pkgs; [
-			nix-tree
-		];
+    environment.systemPackages = with pkgs; [
+      nix-tree # Interactively browse Nix store paths dependencies
+    ];
 
-                services.gvfs.enable = true;
-	};
+    services.gvfs.enable = true; # virtual filesystem support
+  };
 }

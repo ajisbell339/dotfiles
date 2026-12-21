@@ -14,7 +14,7 @@
         }:
         {
           inherit name;
-          exec = "xdg-open ${url}";
+          exec = "xdg-open ${url}"; # opens the url in the default web browser
           icon = "${icon}";
           terminal = false;
           type = "Application";

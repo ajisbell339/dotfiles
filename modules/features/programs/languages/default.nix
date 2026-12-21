@@ -1,11 +1,6 @@
 #{ self, ... }: 
 {
   flake.homeModules.languages = { pkgs, ... }: {
-    #imports = [
-    #  self.homeModules.nix
-    #  self.homeModules.lua
-    #];
-
     home.packages = with pkgs; [
       # Lua
       lua
@@ -18,6 +13,7 @@
       nil
       nixfmt
       nixd
+      alejandra
 
       # CSS and JSON
       vscode-langservers-extracted

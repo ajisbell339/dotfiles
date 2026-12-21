@@ -9,10 +9,10 @@ return {
                 expr = 'import <nixpkgs> { }',
             },
             formatting = {
-                command = { 'nixfmt' },
+                command = { 'alejandra' },
             },
-            -- Optional: option completion for your own NixOS / Home Manager config.
-            -- Uncomment and adjust the path and hostname once you're on NixOS.
+            -- optional: option completion for NixOS/Home Manager config.
+            -- uncomment and adjust the path and hostname once on NixOS.
             options = {
                 nixos = {
                     expr = '(builtins.getFlake "/home/austin/dotfiles").nixosConfigurations.sandbox.options',

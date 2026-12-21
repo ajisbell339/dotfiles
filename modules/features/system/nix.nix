@@ -1,27 +1,27 @@
 {
-    flake.nixosModules.nix = {lib, ...}: {
-        nix = {
-            settings = {
-                trusted-users = [
-                    "austin"
-                ];
+  flake.nixosModules.nix = {...}: {
+    nix = {
+      settings = {
+        trusted-users = [
+          "austin"
+        ];
 
-                experimental-features = [
-                    "nix-command"
-                    "flakes"
-                ];
+        experimental-features = [
+          "nix-command"
+          "flakes"
+        ];
 
-                accept-flake-config = true;
-                auto-optimise-store = true;
-            };
+        accept-flake-config = true;
+        auto-optimise-store = true;
+      };
 
-            gc = {
-                automatic = true;
-                dates = "daily";
-                options = "delete-older-than 10d";
-            };
-        };
-
-        nixpkgs.config.allowUnfree = true;
+      #gc = {
+      #  automatic = true;
+      #  dates = "daily";
+      #  options = "delete-older-than 10d";
+      #};
     };
+
+    nixpkgs.config.allowUnfree = true;
+  };
 }
