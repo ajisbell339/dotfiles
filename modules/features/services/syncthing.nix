@@ -2,7 +2,7 @@
   flake.nixosModules.syncthing = {
     services.syncthing = {
       enable = true;
-      openDefaultPorts = true;
+      openDefaultPorts = true; # GUI port: 8384
     };
   };
 }
