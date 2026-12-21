@@ -1,13 +1,18 @@
-{inputs, dotfilesPath, ...}: {
-	_module.args.mkNixosSystem = { system, modules, specialArgs ? { }, }:
+{ inputs, dotfilesPath, ... }: {
+  _module.args.mkNixosSystem =
+    {
+      system,
+      modules,
+      specialArgs ? { },
+    }:
 
-	inputs.nixpkgs.lib.nixosSystem {
-		inherit system modules;
+    inputs.nixpkgs.lib.nixosSystem {
+      inherit system modules;
 
-		specialArgs = {
-			inherit dotfilesPath;
-                        inherit inputs;
-		}
-		// specialArgs;
-	};
+      specialArgs = {
+        inherit dotfilesPath;
+        inherit inputs;
+      }
+      // specialArgs;
+    };
 }

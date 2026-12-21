@@ -16,7 +16,6 @@
 
     programs = {
       btop.enable = true;
-      #fastfetch.enable = true;
       fzf = {
         enable = true;
         enableZshIntegration = config.programs.zsh.enable;
