@@ -5,6 +5,7 @@
       self.nixosModules.noctalia
       self.nixosModules.niri
       self.nixosModules.luciole
+      self.nixosModules.qbittorrent
     ];
   };
 
