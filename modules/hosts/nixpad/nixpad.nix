@@ -12,6 +12,7 @@
       self.nixosModules.potato
       self.nixosModules.laptop
       self.nixosModules.austin
+      self.nixosModules.qbittorrent
 
       ({pkgs, ...}: {
         home-manager.users.austin = {
