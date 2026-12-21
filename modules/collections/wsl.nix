@@ -16,7 +16,6 @@
       self.homeModules.cli
       self.homeModules.zsh
       self.homeModules.neovim
-      self.homeModules.nix
       self.homeModules.languages
       self.homeModules.git
     ];
