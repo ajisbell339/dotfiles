@@ -7,7 +7,6 @@
       self.nixosModules.printing
       self.nixosModules.networking
       self.nixosModules.syncthing
-      self.nixosModules.localsend
     ];
   };
 
@@ -21,8 +20,6 @@
       self.homeModules.web-apps
       self.homeModules.languages
       self.homeModules.git
-      self.homeModules.freeshow
-      self.homeModules.stylix
     ];
 
     programs.home-manager.enable = true;

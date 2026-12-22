@@ -1,18 +1,18 @@
 {self, ...}: {
-    # Modules to import for weaker systems
-    flake.nixosModules.potato = {
-        imports = [
-            self.nixosModules.xfce
-            self.nixosModules.syncthing
-	];
-    };
+  # Modules to import for weaker systems
+  flake.nixosModules.potato = {
+    imports = [
+      self.nixosModules.xfce
+      self.nixosModules.syncthing
+    ];
+  };
 
-    flake.homeModules.potato = {
-        imports = [
-            # imports here
-            self.homeModules.xfce
-        ];
+  flake.homeModules.potato = {
+    imports = [
+      # imports here
+      self.homeModules.xfce
+    ];
 
-        programs.home-manager.enable = true;
-    };
+    programs.home-manager.enable = true;
+  };
 }

@@ -14,6 +14,7 @@
       self.homeModules.niri
       self.homeModules.noctalia
       self.homeModules.luciole
+      self.homeModules.freeshow
     ];
 
     programs.home-manager.enable = true;
