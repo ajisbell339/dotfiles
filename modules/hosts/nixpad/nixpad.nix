@@ -23,6 +23,9 @@
             self.homeModules.laptop
             self.homeModules.neovim
           ];
+          stylix.targets = {
+            xfce.enable = true;
+          };
         };
 
         networking.hostName = "nixpad";
