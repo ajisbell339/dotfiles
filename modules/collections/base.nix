@@ -22,6 +22,7 @@
       self.homeModules.languages
       self.homeModules.git
       self.homeModules.freeshow
+      self.homeModules.stylix
     ];
 
     programs.home-manager.enable = true;

@@ -1,4 +1,8 @@
-{ self, inputs, ... }: {
+{
+  self,
+  inputs,
+  ...
+}: {
   flake.nixosModules.noctalia = {
     imports = [
       inputs.noctalia.nixosModules.default
@@ -11,7 +15,7 @@
     };
   };
 
-  flake.homeModules.noctalia = { ... }: {
+  flake.homeModules.noctalia = {...}: {
     home.file.".config/noctalia/settings.toml".source = ./settings.toml;
   };
 }

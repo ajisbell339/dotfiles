@@ -1,6 +1,6 @@
 # Post-install instructions
 
-Panel settings are basically impossible if you have multiple machines since they use different IDs for the plugins. It has to be done manually (ew).
+Panel plugin settings are basically impossible if you have multiple machines since they use different IDs for the plugins. It has to be done manually (ew).
 
 ## Display
 
@@ -27,6 +27,8 @@ Panel settings are basically impossible if you have multiple machines since they
 - launcher (Thunar)
 - Window Buttons
 - separator (expand)
+- System tray (if on a laptop)
+- Battery indicator (if on a laptop)
 - Clock
     - [Appearance]
     - Layout: Digital
