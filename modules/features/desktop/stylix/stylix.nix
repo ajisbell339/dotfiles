@@ -7,6 +7,7 @@
         stylix = {
             enable = true;
             autoEnable = true;
+            image = ./kurisu.jpg;
             polarity = "dark";
         };
     };
