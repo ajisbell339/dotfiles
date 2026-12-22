@@ -27,6 +27,8 @@
 
         networking.hostName = "nixpad";
 
+        services.xserver.displayManager.lightdm.background = ../../../assets/walls/yor.png;
+
         environment.systemPackages = with pkgs; [
           # example
         ];

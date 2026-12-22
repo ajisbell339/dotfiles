@@ -1,12 +1,12 @@
-{
-  self,
-  ...
-}:
-{
-  flake.nixosModules.xfce = { pkgs, ... }: {
+{self, ...}: {
+  flake.nixosModules.xfce = {pkgs, dotfilesPath, ...}: {
     services.xserver = {
       enable = true;
-      displayManager.lightdm.enable = true;
+      displayManager.lightdm = {
+        enable = true;
+        greeters.gtk.enable = true;
+        # background = ./yor.png;
+      };
       desktopManager.xfce.enable = true;
       excludePackages = with pkgs; [
         #xterm
@@ -36,10 +36,9 @@
         thunar-volman
       ];
     };
-
   };
 
-  flake.homeModules.xfce = { pkgs, ... }: {
+  flake.homeModules.xfce = {pkgs, ...}: {
     imports = [
       self.homeModules.xconf
     ];
