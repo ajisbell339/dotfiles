@@ -17,52 +17,52 @@
         },
         {
             "type": "os",
-            "key": "{icon} OS",
+            "key": "{icon} OS    ",
             "keyColor": "blue"
         },
         {
             "type": "cpu",
-            "key": "{icon} CPU",
+            "key": "{icon} CPU   ",
             "keyColor": "green"
         },
         {
             "type": "gpu",
-            "key": "{icon} GPU",
+            "key": "{icon} GPU   ",
             "keyColor": "green"
         },
         {
             "type": "memory",
-            "key": "{icon} Mem",
+            "key": "{icon} Mem   ",
             "keyColor": "green"
         },
         {
             "type": "disk",
-            "key": "{icon} Disk",
+            "key": "{icon} Disk  ",
             "keyColor": "green"
         },
         {
             "type": "de",
-            "key": "{icon} DE",
+            "key": "{icon} DE    ",
             "keyColor": "red"
         },
         {
             "type": "wm",
-            "key": " WM",
+            "key": " WM    ",
             "keyColor": "red"
         },
         {
             "type": "lm",
-            "key": "{icon} LM",
+            "key": "{icon} LM    ",
             "keyColor": "red"
         },
         {
             "type": "terminal",
-            "key": "{icon} Term",
+            "key": "{icon} Term  ",
             "keyColor": "red"
         },
         {
             "type": "shell",
-            "key": "{icon} Shell",
+            "key": "{icon} Shell ",
             "keyColor": "red"
         },
         {
@@ -72,7 +72,7 @@
         },
         {
             "type": "font",
-            "key": " Font",
+            "key": " Font  ",
             "keyColor": "yellow"
         }
     ]

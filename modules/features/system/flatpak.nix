@@ -10,6 +10,7 @@
       packages = [
         "com.yacreader.YACReader"
         "org.xiphos.Xiphos"
+        "com.github.k4zmu2a.spacecadetpinball"
       ];
     };
   };
