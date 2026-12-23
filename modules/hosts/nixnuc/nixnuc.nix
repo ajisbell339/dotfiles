@@ -1,32 +1,29 @@
-
 {
   self,
   mkNixosSystem,
   ...
-}: {
-  flake.nixosConfigurations.aura = mkNixosSystem {
+}:
+{
+  flake.nixosConfigurations.nixnuc = mkNixosSystem {
     system = "x86_64-linux";
 
     modules = [
       ./_hardware-configuration.nix
       self.nixosModules.base
       self.nixosModules.workstation
-      self.nixosModules.laptop
       self.nixosModules.austin
-      self.nixosModules.qbittorrent
 
-      ({pkgs, ...}: {
+      ({ pkgs, ... }: {
         home-manager.users.austin = {
           imports = [
             self.homeModules.austin
             self.homeModules.base
             self.homeModules.workstation
-            self.homeModules.laptop
             self.homeModules.neovim
           ];
         };
 
-        networking.hostName = "aura";
+        networking.hostName = "nixnuc";
 
         environment.systemPackages = with pkgs; [
           # example
