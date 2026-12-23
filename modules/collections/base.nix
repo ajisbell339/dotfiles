@@ -1,12 +1,17 @@
-{ self, ... }: {
+{self, ...}: {
   # Basic modules that every system should have to function
-  flake.nixosModules.base = {
+  flake.nixosModules.base = {pkgs, ...}: {
     imports = [
       self.nixosModules.system
       self.nixosModules.desktop
       self.nixosModules.printing
       self.nixosModules.networking
       self.nixosModules.syncthing
+    ];
+    environment.systemPackages = with pkgs; [
+      vlc
+      mpv
+      stremio-linux-shell
     ];
   };
 

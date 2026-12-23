@@ -1,4 +1,4 @@
-{ self, ... }: {
+{self, ...}: {
   # Modules to import for moderately powerful systems
   flake.nixosModules.workstation = {
     imports = [
