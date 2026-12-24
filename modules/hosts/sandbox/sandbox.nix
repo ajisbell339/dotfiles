@@ -10,7 +10,7 @@
     modules = [
       ./_hardware-configuration.nix
       self.nixosModules.base
-      self.nixosModules.workstation
+      self.nixosModules.potato
       self.nixosModules.austin
 
       ({ pkgs, ... }: {
@@ -18,12 +18,14 @@
           imports = [
             self.homeModules.austin
             self.homeModules.base
-            self.homeModules.workstation
+            self.homeModules.potato
             self.homeModules.neovim
           ];
         };
 
         networking.hostName = "sandbox";
+
+        services.xserver.displayManager.lightdm.background = ../../../assets/walls/wall2.png;
 
         environment.systemPackages = with pkgs; [
           # example

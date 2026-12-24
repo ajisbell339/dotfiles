@@ -12,6 +12,7 @@
       self.nixosModules.base
       self.nixosModules.workstation
       self.nixosModules.austin
+      self.nixosModules.qbittorrent
 
       ({ pkgs, ... }: {
         home-manager.users.austin = {
