@@ -78,10 +78,10 @@ interval_seconds = 600
 order = "random"
 
 [wallpaper.default]
-path = "/home/austin/dotfiles/assets/walls/wall1.jpg"
+path = "/home/austin/dotfiles/assets/walls/wall001.jpg"
 
 [wallpaper.last]
-path = "/home/austin/dotfiles/assets/walls/wall1.jpg"
+path = "/home/austin/dotfiles/assets/walls/wall001.jpg"
 
 [widget.bar]
 type = "raycursive/niri-displays:bar"

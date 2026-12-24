@@ -17,3 +17,5 @@ All of the code here is basically reverse-engineered from other people's configs
 [] dedicated firefox module
 
 [] maybe look into stylix again
+
+[] figure out some xconf quirks
