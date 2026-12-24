@@ -30,6 +30,11 @@
         url = "https://mynixos.com";
         icon = ../../assets/mynixos.svg;
       }
+      {
+        name = "Syncthing";
+        url = "http://127.0.0.1:8384";
+        icon = ../../assets/syncthing.svg;
+      }
     ];
 
     home.username = "austin";
