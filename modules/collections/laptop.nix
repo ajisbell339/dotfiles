@@ -1,19 +1,21 @@
 {self, ...}: {
-    # Modules specific for laptops
-    flake.nixosModules.laptop = {
-        imports = [
-            self.nixosModules.backlight
-            self.nixosModules.fingerprint
-            self.nixosModules.bluetooth
-            self.nixosModules.power-management
-	];
-    };
+  # Modules specific for laptops
+  flake.nixosModules.laptop = {
+    imports = [
+      self.nixosModules.backlight
+      self.nixosModules.fingerprint
+      self.nixosModules.bluetooth
+      self.nixosModules.power-management
+    ];
 
-    flake.homeModules.laptop = {
-        imports = [
-            # imports here
-        ];
+    #boot.kernelParams = ["psmouse.synaptics_intertouch=0"];
+  };
 
-        programs.home-manager.enable = true;
-    };
+  flake.homeModules.laptop = {
+    imports = [
+      # imports here
+    ];
+
+    programs.home-manager.enable = true;
+  };
 }
