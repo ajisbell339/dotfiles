@@ -5,7 +5,6 @@
       displayManager.lightdm = {
         enable = true;
         greeters.gtk.enable = true;
-        # background = ./yor.png;
       };
       desktopManager.xfce.enable = true;
       excludePackages = with pkgs; [

@@ -13,6 +13,7 @@
       self.nixosModules.workstation
       self.nixosModules.austin
       self.nixosModules.qbittorrent
+      self.nixosModules.intel
 
       ({ pkgs, ... }: {
         home-manager.users.austin = {
