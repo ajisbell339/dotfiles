@@ -7,6 +7,8 @@
       dataDir = "/home/austin/.local.state/syncthing";
       configDir = "/home/austin/.config/syncthing";
       openDefaultPorts = true; # GUI port: 8384
+      overrideDevices = false;
+      overrideFolders = false;
     };
 
     networking.firewall.allowedTCPPorts = [8384 22000];
