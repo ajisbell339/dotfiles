@@ -69,9 +69,13 @@ builtin_ids = ["alacritty", "btop", "gtk3", "gtk4", "luciole", "niri"]
 community_ids = ["fastfetch", "eza"]
 enable_community_templates = true
 
+[wallpaper]
+directory = "/home/austin/dotfiles/assets/walls"
+
 [wallpaper.automation]
 enabled = true
 interval_seconds = 600
+order = "random"
 
 [wallpaper.default]
 path = "/home/austin/dotfiles/assets/walls/wall1.jpg"

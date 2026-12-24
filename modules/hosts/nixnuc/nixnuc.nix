@@ -13,6 +13,7 @@
       self.nixosModules.austin
       self.nixosModules.qbittorrent
       self.nixosModules.intel
+      self.nixosModules.tailscale
 
       ({pkgs, ...}: {
         home-manager.users.austin = {
@@ -26,7 +27,7 @@
 
         networking.hostName = "nixnuc";
 
-        hardware.graphics.extraPackages = with pkgs; [ intel-compute-runtime ];
+        hardware.graphics.extraPackages = with pkgs; [intel-compute-runtime];
 
         environment.systemPackages = with pkgs; [
           # example
