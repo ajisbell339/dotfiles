@@ -2,8 +2,7 @@
   self,
   mkNixosSystem,
   ...
-}:
-{
+}: {
   flake.nixosConfigurations.nixnuc = mkNixosSystem {
     system = "x86_64-linux";
 
@@ -15,7 +14,7 @@
       self.nixosModules.qbittorrent
       self.nixosModules.intel
 
-      ({ pkgs, ... }: {
+      ({pkgs, ...}: {
         home-manager.users.austin = {
           imports = [
             self.homeModules.austin
@@ -26,6 +25,8 @@
         };
 
         networking.hostName = "nixnuc";
+
+        hardware.graphics.extraPackages = with pkgs; [ intel-compute-runtime ];
 
         environment.systemPackages = with pkgs; [
           # example
