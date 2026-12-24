@@ -1,4 +1,4 @@
-{ self, ... }: {
+{self, ...}: {
   flake.homeModules.austin = {
     imports = [
       self.homeModules.git
@@ -39,7 +39,5 @@
     home.sessionVariables = {
       EDITOR = "nvim";
     };
-
-    programs.firefox.enable = true;
   };
 }

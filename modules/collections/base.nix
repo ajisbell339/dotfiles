@@ -27,6 +27,9 @@
       self.homeModules.git
     ];
 
-    programs.home-manager.enable = true;
+    programs = {
+      home-manager.enable = true;
+      firefox.enable = true;
+    };
   };
 }
