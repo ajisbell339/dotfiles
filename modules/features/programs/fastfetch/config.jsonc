@@ -74,6 +74,11 @@
             "type": "font",
             "key": " Font  ",
             "keyColor": "yellow"
+        },
+        {
+            "type": "colors",
+            "paddingLeft": 2,
+            "symbol": "circle"
         }
     ]
 }
