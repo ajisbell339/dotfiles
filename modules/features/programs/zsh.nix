@@ -17,7 +17,7 @@
         ".." = "cd ..";
         dot = "cd ~/dotfiles";
         tree = "eza -Ta --icons --color --hyperlink --group-directories-first --short-nix";
-        nfu = "sudo nix flake update";
+        update = "sudo nix flake update";
         nrs = "sudo nixos-rebuild switch --flake";
         rebuild = "nh os switch /home/austin/dotfiles";
         btw = "fastfetch";

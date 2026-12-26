@@ -1,5 +1,5 @@
 {self, ...}: {
-  flake.nixosModules.system = {
+  flake.nixosModules.system = {pkgs, ...}: {
     imports = [
       self.nixosModules.appimage
       self.nixosModules.boot
@@ -10,6 +10,10 @@
       self.nixosModules.nix
       self.nixosModules.shell
       self.nixosModules.misc-apps
+    ];
+
+    environment.systemPackages = with pkgs; [
+      nomacs
     ];
   };
 }

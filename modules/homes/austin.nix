@@ -35,6 +35,11 @@
         url = "http://127.0.0.1:8384";
         icon = ../../assets/syncthing.svg;
       }
+      {
+        name = "Wallhaven";
+        url = "https://wallhaven.cc";
+        icon = ../../assets/wallhaven.png;
+      }
     ];
 
     home.username = "austin";
