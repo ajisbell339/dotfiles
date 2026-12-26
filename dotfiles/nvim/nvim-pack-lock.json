@@ -42,7 +42,7 @@
       "src": "https://github.com/petertriho/nvim-scrollbar"
     },
     "nvim-treesitter": {
-      "rev": "e5761b293d91875585ff3d96b60fb9d7d778d30a",
+      "rev": "8ba77e79d8d734ac2184bfee0aaff397d3eb7f49",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter"
     },
     "nvim-web-devicons": {
@@ -54,7 +54,7 @@
       "src": "https://github.com/nvim-lua/plenary.nvim"
     },
     "render-markdown.nvim": {
-      "rev": "d0eec75532054052517b493f70d9e804fb40a35c",
+      "rev": "980585a14875971b375d7736e1ac35152834fce0",
       "src": "https://github.com/MeanderingProgrammer/render-markdown.nvim"
     },
     "reveal.nvim": {
@@ -86,7 +86,7 @@
       "src": "https://github.com/josstei/whisk.nvim"
     },
     "yazi.nvim": {
-      "rev": "edd657bbfff63e2fc7f8a69db01af50e9d7d770b",
+      "rev": "9bebd185b92e9be9002c5205b01083e9faeb4c19",
       "src": "https://github.com/mikavilpas/yazi.nvim"
     }
   }
