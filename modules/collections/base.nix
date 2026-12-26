@@ -7,6 +7,7 @@
       self.nixosModules.printing
       self.nixosModules.networking
       self.nixosModules.syncthing
+      self.nixosModules.automount
     ];
     environment.systemPackages = with pkgs; [
       vlc
@@ -25,6 +26,7 @@
       self.homeModules.web-apps
       self.homeModules.languages
       self.homeModules.git
+      self.homeModules.automount
     ];
 
     programs = {
