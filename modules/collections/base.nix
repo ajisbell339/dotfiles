@@ -8,11 +8,13 @@
       self.nixosModules.networking
       self.nixosModules.syncthing
       self.nixosModules.automount
+      self.nixosModules.adguard
     ];
     environment.systemPackages = with pkgs; [
       vlc
       mpv
       stremio-linux-shell
+      dig
     ];
   };
 
