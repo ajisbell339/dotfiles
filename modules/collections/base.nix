@@ -14,7 +14,6 @@
       vlc
       mpv
       stremio-linux-shell
-      dig
     ];
   };
 
