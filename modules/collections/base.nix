@@ -4,29 +4,36 @@
     imports = [
       self.nixosModules.system
       self.nixosModules.desktop
-      self.nixosModules.printing
       self.nixosModules.networking
-      self.nixosModules.syncthing
+
+      # Programs
+
+      # Services
+      self.nixosModules.printing
       self.nixosModules.automount
+      self.nixosModules.syncthing
       self.nixosModules.adguard
     ];
+
     environment.systemPackages = with pkgs; [
-      vlc
-      mpv
-      stremio-linux-shell
+      # extras
     ];
   };
 
   flake.homeModules.base = {
     imports = [
+      self.homeModules.networking
+      self.homeModules.languages
+      self.homeModules.git
+
+      # Programs
       self.homeModules.alacritty
       self.homeModules.cli
       self.homeModules.zsh
       self.homeModules.neovim
-      self.homeModules.networking
       self.homeModules.web-apps
-      self.homeModules.languages
-      self.homeModules.git
+
+      # Services
       self.homeModules.automount
     ];
 

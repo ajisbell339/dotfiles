@@ -8,31 +8,48 @@
 
     modules = [
       ./_hardware-configuration.nix
+      # Collections
       self.nixosModules.base
       self.nixosModules.workstation
-      self.nixosModules.austin
       self.nixosModules.laptop
-      self.nixosModules.qbittorrent
+
+      # User
+      self.nixosModules.austin
+
+      # Hardware
       self.nixosModules.intel
+
+      # Programs
+      self.nixosModules.qbittorrent
       self.nixosModules.tailscale
+
+      # Services
 
       ({pkgs, ...}: {
         home-manager.users.austin = {
           imports = [
-            self.homeModules.austin
+            # Collections
             self.homeModules.base
             self.homeModules.workstation
-            self.homeModules.neovim
             self.homeModules.laptop
+
+            # Home Manager configuration
+            self.homeModules.austin
+
+            # Programs
+            self.homeModules.neovim
+
+            # Services
           ];
         };
 
         networking.hostName = "nixyoga";
 
+        # 12th gen or later Intel chips, if older use `intel-compute-runtime-legacy1`
         hardware.graphics.extraPackages = with pkgs; [intel-compute-runtime];
 
         environment.systemPackages = with pkgs; [
-          # example
+          # Packages that only this host should have
         ];
 
         system.stateVersion = "26.11";
