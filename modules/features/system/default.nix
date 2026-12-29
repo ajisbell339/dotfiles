@@ -19,6 +19,8 @@
       vlc
       mpv
       stremio-linux-shell
+      tldr
+      zettlr
     ];
   };
 }

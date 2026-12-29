@@ -13,7 +13,7 @@
       "src": "https://github.com/indium114/cheaty.nvim"
     },
     "dashboard-nvim": {
-      "rev": "f787e3462c2ee2b6117b17c1aa4ddf66cb6f57fe",
+      "rev": "9b6e32a578028f2fea1b9e0f71d72cf1e1c77565",
       "src": "https://github.com/nvimdev/dashboard-nvim"
     },
     "lualine.nvim": {
@@ -30,7 +30,7 @@
       "version": "3.0.0 - 4.0.0"
     },
     "nui.nvim": {
-      "rev": "10fc361835c856ba4233ef5ea135b919bf3dce97",
+      "rev": "a2ef3bb6d871dc920af900fd653b8338f3339920",
       "src": "https://github.com/MunifTanjim/nui.nvim"
     },
     "nvim-autopairs": {
@@ -42,11 +42,11 @@
       "src": "https://github.com/petertriho/nvim-scrollbar"
     },
     "nvim-treesitter": {
-      "rev": "8ba77e79d8d734ac2184bfee0aaff397d3eb7f49",
+      "rev": "33948e31a38c921755a24f0b9edfdce29d257482",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter"
     },
     "nvim-web-devicons": {
-      "rev": "a4ae0b8c865d28e45eb364168ec0548cc54ab82b",
+      "rev": "1058ecdb7f3b6395dd464b02581ee0e4b1ff44d9",
       "src": "https://github.com/nvim-tree/nvim-web-devicons"
     },
     "plenary.nvim": {
@@ -86,7 +86,7 @@
       "src": "https://github.com/josstei/whisk.nvim"
     },
     "yazi.nvim": {
-      "rev": "9bebd185b92e9be9002c5205b01083e9faeb4c19",
+      "rev": "487d4b9d3e7c9c90833a2e598ffcd4e6a1ac43fa",
       "src": "https://github.com/mikavilpas/yazi.nvim"
     }
   }
