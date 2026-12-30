@@ -6,6 +6,7 @@
       self.nixosModules.noctalia
       self.nixosModules.niri
       self.nixosModules.luciole
+      self.nixosModules.umbriel
 
       # Programs
       self.nixosModules.qbittorrent
@@ -20,6 +21,7 @@
       self.homeModules.niri
       self.homeModules.noctalia
       self.homeModules.luciole
+      self.homeModules.umbriel
 
       # Programs
       self.homeModules.freeshow
