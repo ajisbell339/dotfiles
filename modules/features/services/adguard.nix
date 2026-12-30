@@ -6,9 +6,8 @@
       adguardhome = {
         enable = true;
         # You can select any ip and port, just make sure to open firewalls where needed
-        host = "127.0.0.1";
-        port = 3003;
         settings = {
+          http.address = "127.0.0.1:3003";
           dns = {
             upstream_dns = [
               # Example config with quad9

@@ -2,6 +2,7 @@
   flake.nixosModules.automount = {
     services.udisks2.enable = true;
   };
+
   flake.homeModules.automount = {
     services.udiskie = {
       enable = true;

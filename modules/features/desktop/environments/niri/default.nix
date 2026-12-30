@@ -28,9 +28,16 @@
     };
   };
 
-  flake.homeModules.niri = {pkgs, ...}: {
+  flake.homeModules.niri = {
+    pkgs,
+    lib,
+    ...
+  }: {
     home.file.".config/niri/config.kdl".source = ./config.kdl;
-
+    home.activation.niriNoctaliaPlaceholder = lib.hm.dag.entryAfter ["writeBoundary"] ''
+      mkdir -p "$HOME/.config/niri"
+      [ -e "$HOME/.config/niri/noctalia.kdl" ] || touch "$HOME/.config/niri/noctalia.kdl"
+    '';
     gtk = {
       enable = true;
       font = {

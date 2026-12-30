@@ -15,7 +15,10 @@
     ];
 
     programs = {
-      btop.enable = true; # system monitor
+      btop = {
+        enable = true; # system monitor
+        settings.color_theme = "noctalia";
+    };
       fzf = {
         enable = true; # fuzzy finder
         enableZshIntegration = config.programs.zsh.enable;
@@ -31,6 +34,10 @@
             show_hidden = true;
             scrolloff = 8;
           };
+        };
+        theme.flavor = {
+            dark = "noctalia";
+            light = "noctalia";
         };
       };
       bat.enable = true; # better cat
