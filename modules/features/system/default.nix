@@ -9,18 +9,12 @@
       self.nixosModules.nix-tools
       self.nixosModules.nix
       self.nixosModules.shell
-      self.nixosModules.misc-apps
     ];
 
     environment.systemPackages = with pkgs; [
       # One-liners that don't need a module
-      nomacs
-      onlyoffice-desktopeditors
       vlc
-      mpv
-      stremio-linux-shell
       tldr
-      zettlr
     ];
   };
 }

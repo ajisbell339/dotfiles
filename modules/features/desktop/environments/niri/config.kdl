@@ -456,6 +456,7 @@ binds {
     //     release { spawn "notify-send" "Disable push-to-talk!"; }
     // }
 
+    Mod+O { toggle-overview; }
     Mod+Q repeat=false { close-window; }
     Alt+F4 repeat=false { close-window; }
 

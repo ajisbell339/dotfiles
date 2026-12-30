@@ -22,6 +22,7 @@
       # Programs
       self.nixosModules.qbittorrent
       self.nixosModules.tailscale
+      self.nixosModules.extra-programs
 
       # Services
 

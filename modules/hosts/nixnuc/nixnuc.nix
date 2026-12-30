@@ -14,6 +14,7 @@
       self.nixosModules.qbittorrent
       self.nixosModules.intel
       self.nixosModules.tailscale
+      self.nixosModules.extra-programs
 
       ({pkgs, ...}: {
         home-manager.users.austin = {
