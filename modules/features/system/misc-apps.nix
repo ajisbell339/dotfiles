@@ -6,6 +6,7 @@
       cowsay
       starfetch
       fetch
+      cbonsai
     ];
   };
 }

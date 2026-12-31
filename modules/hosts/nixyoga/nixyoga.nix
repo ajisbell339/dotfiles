@@ -39,6 +39,7 @@
 
             # Programs
             self.homeModules.neovim
+            self.homeModules.rofi
 
             # Services
           ];
