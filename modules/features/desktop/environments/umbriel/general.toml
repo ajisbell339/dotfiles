@@ -104,7 +104,7 @@ autostart = ["noctalia"]
 [output.eDP-1]
 # mode = "2560x1440@144"
 # position = [0, 0]
-scale = 1.25
+scale = 1.5
 # vrr = "fullscreen" # Hardware cursor movement can follow the game's frame rate while VRR is active.
 hdr = "auto"
 # sdr_transfer = "gamma22" # Or "srgb" for piecewise SDR decoding in HDR.
