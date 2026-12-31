@@ -1,0 +1,137 @@
+# ==============================================================================
+# Appearance
+# https://docs.noctalia.dev/umbriel/appearance/
+#
+[appearance]
+prefer_no_csd = true # Ask apps to leave window controls to Umbriel even when title bars are off.
+# corner_shape = "smooth" # Or "circular" for plain circular arcs.
+
+corner_radius = 0
+border_width = 2
+outer_border_width = 0
+
+# Windows and shell surfaces share shadow settings. Set opacity in colors.shadow.
+# [appearance.shadow]
+# enabled = true
+# softness = 10
+# offset_x = 2
+# offset_y = 2
+
+# Blur uses a smaller radius than the built-in default.
+[appearance.blur]
+radius = 3
+# Share live native blur across a translucent title bar and client background.
+# Requires optimized = false; client-requested blur retains its own region.
+# include_title_bar = true
+
+# Applications using ext_background_effect_v1 ask for blur on their own surface.
+# Their regions control blur independently of surface alpha and blur_ignore_alpha.
+# Set to false to ignore their requests by default; window rules can override it.
+# client_requests = true
+
+# Optional title bar with modifier-free dragging and floating frame resizing.
+# [appearance.title_bar]
+# mode = "on" # Follow client decoration preferences.
+# Use "negotiated" to hide bars on Wayland windows that do not negotiate decorations.
+# Use "forced" to always show bars, or "off" to hide them. Window rules can override this.
+# height = 28
+# font = "sans 10"
+# title_align = "left" # "left", "center" (on the whole bar, clear of the buttons), or "right".
+# button_position = "right" # or "left"
+# buttons = ["minimize", "maximize", "close"] # From the title outward; leave one out to hide it.
+# button_size = -1 # Diameter or side in logical pixels, 1 up to height; -1 derives it from height.
+# button_gap = 8 # Space between neighbouring buttons.
+# button_padding = -1 # Space between the button row and the bar edge: -1 matches the space above and below.
+# button_corner_radius = -1 # Follow the window's corner_radius; 0 makes square buttons.
+# button_glyph = "hover" # X, square, and underscore symbols: "always", "hover" (while hovered or pressed), or "never".
+# button_glyph_size = -1 # Symbol side in logical pixels, 1 to 128; -1 spans half the button.
+# button_glyph_stroke = -1 # Symbol stroke in logical pixels, 0.5 to 16; -1 is one twelfth of the button.
+# button_background = true # Show colored backgrounds behind the symbols.
+#
+# [appearance.title_bar.actions]
+# double_click = "window-toggle-maximize" # Action on left double-click; "" disables it.
+# middle_click = "window-close" # Action on middle-click (unset by default).
+# right_click = "window-toggle-floating" # Action on right-click (unset by default).
+# scroll_up = "workspace-previous" # Action on vertical wheel up over the bar (unset by default).
+# scroll_down = "workspace-next" # Action on vertical wheel down over the bar (unset by default).
+
+# Optional button palette. Glyph colors also apply when button backgrounds are off.
+# [colors.title_bar]
+# close = "#FF6B6BFF"
+# close_glyph = "#141419FF"
+# close_glyph_hover = "#141419FF"
+# maximize = "#7AA3FFFF"
+# maximize_glyph = "#141419FF"
+# maximize_glyph_hover = "#141419FF"
+# minimize = "#FFD166FF"
+# minimize_glyph = "#141419FF"
+# minimize_glyph_hover = "#141419FF"
+
+# Choose the background color shown if the lock screen takes too long to appear.
+# [colors]
+# backdrop = "#000000FF"
+
+# ==============================================================================
+# Effects
+# Every effect is off until a preset is selected; border and window effects
+# scale with overview zoom. Include a bundled preset (adjust /usr for the
+# package prefix), then select it by name.
+# https://docs.noctalia.dev/umbriel/effects/
+#
+# [include]
+# files = ["/usr/share/umbriel/effects/border/pulse/effect.toml"]
+# For a cursor tail, include /usr/share/umbriel/effects/cursor/trail/effect.toml
+# and set cursor = "trail" in [effects].
+# For audio-reactive borders, include /usr/share/umbriel/effects/border/audio/effect.toml
+# and set border = "audio" in [effects].
+# Enable Noctalia's Umbriel audio provider in its shell settings, or supply an
+# external effect-audio v2 producer with 64 spectrum bands. Umbriel does not capture audio.
+# Pools accept matching presets defined/included separately. This one-member
+# example uses the bundled pulse preset; add other border names to choose.
+#
+# [effects.pool.borders]
+# kind = "border"
+# choose = ["pulse"]
+# selection = "unused_first" # or round_robin, random
+# Select with border = "borders" in your [effects] table.
+# Add to your existing [keybinds] table:
+# "Mod+Shift+E" = "effect-border-cycle borders"
+# "Mod+Ctrl+E" = "effect-border-toggle"
+# "Mod+Alt+E" = "effect-border-reset"
+#
+# To cycle backdrops behind the focused window, add both of these paths to [include].files:
+# /usr/share/umbriel/effects/backdrop/glass/effect.toml
+# /usr/share/umbriel/effects/backdrop/liquid-glass/effect.toml
+# Add this binding to your existing [keybinds] table:
+# "Alt+W" = { action = "effect-backdrop-cycle materials", repeat = false }
+#
+# [effects.pool.materials]
+# kind = "backdrop"
+# choose = ["glass", "liquid-glass"]
+# selection = "round_robin"
+#
+# [effects]
+# border = "pulse"
+# backdrop = "materials" # Window rules can override this with backdrop_effect.
+# Draw the border on every decorated, non-urgent, non-fullscreen window, not
+# just the focused one (overview cards included).
+# border_unfocused = true
+# Window rules can override this with border_effect_unfocused = true or false.
+# For a screen effect only while an output is shared (a portal screen share or a
+# screenshot), include /usr/share/umbriel/effects/screen/vignette/effect.toml and
+# set screen_cast = "vignette" in [effects]; add in_capture = true for viewers to see it.
+
+# Optional glass: add effects/backdrop/glass/effect.toml from the installed
+# Umbriel data directory to [include].files, then select it in a window rule:
+# [[window_rule]]
+# match.app_id = "^foot$"
+# backdrop_effect = "glass"
+# blur_ignore_alpha = 0.01
+# corner_radius = 12
+# The bundled preset joins eligible translucent title bars to the client glass.
+# Window effects draw over the client, followed by the border overlay.
+# Use a backdrop preset to keep an effect behind text on translucent windows.
+# Window/backdrop presets may use an ordered chain instead of `shader`:
+# [effects.preset.material]
+# kind = "window"
+# passes = [{ shader = "first.glsl" }, { shader = "second.glsl" }]

@@ -14,23 +14,14 @@
     programs.umbriel = {
       enable = true;
       settings = {
-        general = {
-          autostart = ["noctalia"];
-        };
-        layout = {
-          mode = "scrolling";
-          gap = 2;
-        };
-        input = {
-          keyboard = {
-            layout = "us";
-          };
-        };
-        keybinds = {
-          "Mod+T" = "spawn alacritty";
-          "Mod+Q" = "window-close";
-          "Mod" = "spawn noctalia msg panel-toggle launcher";
-        };
+        include.files = [
+          "/home/austin/dotfiles/modules/features/desktop/environments/umbriel/general.toml"
+          "/home/austin/dotfiles/modules/features/desktop/environments/umbriel/appearance.toml"
+          "/home/austin/dotfiles/modules/features/desktop/environments/umbriel/input.toml"
+          "/home/austin/dotfiles/modules/features/desktop/environments/umbriel/keybinds.toml"
+          "/home/austin/dotfiles/modules/features/desktop/environments/umbriel/layout.toml"
+          "/home/austin/dotfiles/modules/features/desktop/environments/umbriel/rules.toml"
+        ];
       };
     };
   };

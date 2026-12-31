@@ -1,0 +1,308 @@
+# ==============================================================================
+# Window rules
+# Rules combine in order, with later values overriding earlier ones.
+# https://docs.noctalia.dev/umbriel/window-rules/
+
+# Keep the selected border effect on an audio player even without focus.
+# [[window_rule]]
+# match.app_id = "^io[.]github[.]nokse22[.]high-tide$"
+# border_effect_unfocused = true
+
+# [effects.preset.glass]
+# kind = "backdrop"
+# shader = "glass.glsl"
+# [[window_rule]]
+# backdrop_effect = "glass" # "off" restores the configured native blur.
+
+# Blur windows over the cached wallpaper blur. Set blur_optimized = false to
+# include overlapping windows behind them, at a GPU cost on every frame that
+# moves anything behind them.
+[[window_rule]]
+blur = true
+
+# Ignore client blur requests for one application and its popups.
+# [[window_rule]]
+# match.app_id = "^org[.]gnome[.]Nautilus$"
+# blur_client_requests = false
+
+[[window_rule]]
+match.app_id = "^dev.noctalia.Noctalia$"
+default_floating = true
+default_floating_size_px = { width = 1020, height = 900 }
+
+[[window_rule]]
+match.app_id = "^dev.noctalia.UmbrielSharePicker$"
+default_floating = true
+default_floating_size_px = { width = 800, height = 600 }
+
+[[window_rule]]
+match.app_id = "^dev.noctalia.UmbrielShortcuts$"
+default_floating = true
+default_floating_size_px = { width = 940, height = 640 }
+
+[[window_rule]]
+match.title = "^(Picture-in-Picture|Picture in picture)$"
+default_floating = true
+default_maximize = false
+default_position = { x = 20, y = 20, anchor = "bottom_right" }
+# Uncomment both to keep focus on your current window when Picture-in-Picture opens or requests activation.
+# default_focused = false
+# focus_on_activate = false
+
+[[window_rule]]
+match.title = "^notificationtoasts_.+_desktop"
+default_position = { x = 0, y = 0, anchor = "bottom_right" }
+default_focused = false
+default_pinned = true
+
+# Keep game menus inside their window; a focus or workspace keybind releases the pointer.
+# [[window_rule]]
+# match.app_id = "^steam_app_.*$"
+# confine_pointer = true
+
+# Scroll more slowly on the touchpad in one application.
+# [[window_rule]]
+# match.app_id = "^chromium$"
+# touchpad_scroll_factor = 0.5
+
+# Show title bars only when the window's workspace uses the stacking layout.
+# Keep [appearance.title_bar] mode = "off" for other layouts.
+# [[window_rule]]
+# match.layout = "stacking"
+# title_bar = "on"
+
+# Keep compositor shortcuts available while a virtual machine window is focused.
+# [[window_rule]]
+# match.app_id = "^virt-manager$"
+# allow_shortcuts_inhibit = false
+
+# Keep an application drawing while it is hidden on another workspace, for programs whose other work stalls without it.
+# [[window_rule]]
+# match.app_id = "^obs$"
+# background_render = true
+
+# Keep matching windows visible locally but absent from screenshots and recordings.
+# https://docs.noctalia.dev/umbriel/window-rules-behavior/#hide-a-window-from-screenshots
+# [[window_rule]]
+# match.app_id = "^private-app$"
+# block_capture = true
+
+# Hide an app only while it belongs to the exact named workspace "work".
+# [[window_rule]]
+# match.app_id = "^org.signal.Signal$"
+# match.workspace = "work" # An integer matches the one-based position instead.
+# block_capture = true
+# match.output = "^DP-1$" # Optionally limit the rule to one monitor.
+
+# Keep sandboxed windows out of screenshots and recordings. The sandbox engine
+# labels the Wayland connection; the application cannot change it.
+# https://docs.noctalia.dev/umbriel/security/#rules-for-sandboxed-windows
+# [[window_rule]]
+# match.sandbox_engine = "^org[.]flatpak$"
+# block_capture = true
+
+# Keep matching windows where they are: pointer drags that would move them are ignored.
+# https://docs.noctalia.dev/umbriel/window-rules-behavior/#keep-a-window-in-place
+# [[window_rule]]
+# match.app_id = "^private-app$"
+# block_move = true
+
+# Manage one application's modal dialogs and fixed-size Xwayland tools independently.
+# [[window_rule]]
+# match.app_id = "^gimp"
+# match.is_dialog = true
+# attach_to_parent = false
+
+# Size a window differently on each monitor. match.output accepts a connector
+# name ("HDMI-A-1") or a monitor descriptor as `umbriel outputs` prints it.
+# [[window_rule]]
+# match.app_id = "^obsidian$"
+# match.output = "AU Optronics"
+# default_scrolling_extent = 1
+
+# Give lone windows a slide and floating windows a quick fade. A rule changes only the matched window's own events;
+# crowded tiles and workspace reflow keep the global [animation] timing.
+# [[window_rule]]
+# match.is_alone = true
+# animation.windows_in.style = "slide"
+#
+# [[window_rule]]
+# match.is_floating = true
+# animation.windows_in.style = "fade"
+# animation.windows_in.curve = "easeout" # duration_ms has no effect on the default spring curve
+# animation.windows_in.duration_ms = 150
+
+# Run a custom open shader on one application. Clear a global effect with animation.windows_in.effect = "".
+# [[window_rule]]
+# match.app_id = "^mpv$"
+# animation.windows_in.effect = "wipe"
+
+# Named scratchpads can launch an application when toggled while empty.
+# [[scratchpad]]
+# name = "music"
+# spawn_when_empty = "spotify"
+# Hide the scratchpad when its last window closes, so the next toggle relaunches.
+# hide_when_empty = true
+# Preserve each window's current size proportions when moving between monitors.
+# proportional_size = true
+# A shown scratchpad hides when you click or focus a window behind it. Turn this off to keep it up instead.
+# modal = false
+# A shown scratchpad hides when you switch workspace. Turn this on to keep it up across workspaces.
+# sticky = true
+# Applications launched while the scratchpad is shown join it. Turn this off to open them on the workspace under it.
+# capture_launches = false
+# Tile the scratchpad's windows instead of floating them; takes the [[workspace]] layout keys.
+# layout.mode = "dwindle"
+
+# [[window_rule]]
+# match.app_id = "^spotify$"
+# default_scratchpad = "music"
+
+# Keep Firefox's fullscreen video inside its tile or floating window.
+# [[window_rule]]
+# match.app_id = "^firefox$"
+# windowed_fullscreen = true
+
+# Give scratchpad windows their own border colors.
+# [[window_rule]]
+# match.is_scratchpad = true
+# border_color_focused = "#E5C07BFF"
+# border_color_unfocused = "#5C4A2AFF"
+
+# Hide enabled title bars only while a window is maximized to edges.
+# [[window_rule]]
+# match.is_maximized_to_edges = true
+# title_bar = "off"
+
+# Frame the window being screencast; viewers never see the frame.
+# [[window_rule]]
+# match.is_cast_target = true
+# border_color_focused = "#40C057FF"
+# border_color_unfocused = "#40C057FF"
+
+# Leave an application that draws its own corners and shadow undecorated.
+# [[window_rule]]
+# match.app_id = "^org[.]gnome[.]TextEditor$"
+# border_width = 0
+# corner_radius = 0
+# shadow = false
+
+# ==============================================================================
+# Layer rules
+# https://docs.noctalia.dev/umbriel/layer-rules/
+[[layer_rule]]
+match.namespace = "^noctalia-(bar-[^\"]+|notification|dock|panel|attached-panel|osd|desktop-widget-[^\"]*)$"
+blur = true
+blur_ignore_alpha = 0.4
+blur_popups = true
+
+# Optional liquid glass by trivisa-itihasa. Include backdrop/liquid-glass/effect.toml
+# from the bundled effects directory. Tune refraction, bezel, dispersion, highlight,
+# outline and tint in [effects.preset.liquid-glass.glass] in a local copy.
+# [[layer_rule]]
+# match.namespace = "^noctalia-(bar-.*|notification|dock|panel|attached-panel|osd)$"
+# backdrop_effect = "liquid-glass"
+# blur_ignore_alpha = 0.0
+# corner_radius = 12 # Used only without a client blur region.
+
+# Panels, the dock, notifications and OSDs open over windows, so they blur the
+# live content behind them. The bar and desktop widgets sit on the wallpaper and
+# keep the cached wallpaper blur.
+[[layer_rule]]
+match.namespace = "^noctalia-(notification|dock|panel|attached-panel|osd)$"
+blur_optimized = false
+
+# ==============================================================================
+# Overview
+# Built-in overview and animation values are used. The top-left hot corner opens
+# the overview after a short delay.
+# Overview: https://docs.noctalia.dev/umbriel/workspaces-overview/
+# Spread: https://docs.noctalia.dev/umbriel/spread-overview/
+# Animation: https://docs.noctalia.dev/umbriel/animation/
+#
+# [overview]
+# shortcut_keys = "1234567890" # Window badges take priority over typing to search in the shell.
+# titles = true # Window title along the bottom of each card.
+# close_buttons = true # Close button on each card.
+# right_button_pan = true # Drag with the right button to navigate, like the middle button.
+#
+# Optional window overview preferences. all_outputs = true gathers windows on
+# the invoking screen; false keeps each monitor's windows on their own screen.
+# [overview.spread]
+# all_workspaces = true
+# all_outputs = true
+# show_app_icon = false # Show the application icon above the title when available.
+# workspace_strip = true # Live workspace miniatures: click to switch, drop a card to move it.
+# strip_size = 1.0 # Scale on the built-in miniature size (0.25-4.0).
+#
+# [overview.switcher]
+# style = "carousel" # carousel, grid, compact or icons
+# mru = false
+# show_caption = true
+# show_count = true
+# show_app_icon = true
+# colorize_icons = false
+# show_all_outputs = true
+# current_workspace_only = false
+#
+[hot_corners.top_left]
+enabled = true
+delay_ms = 500
+action = "overview-open"
+
+# Hot edges run an action when the pointer is pushed against an outer output
+# edge (left, right, top, bottom). All are disabled by default.
+# [hot_edges.left]
+# enabled = true
+# resistance_px = 300
+# action = "window-focus-left"
+# overview = false # Also run while the overview is open.
+
+# Window-rule opacity and blur fade on focus changes by default, as does opacity
+# set by window-set-opacity and window-modify-opacity. Disable this independently
+# of border fades, or choose its own duration and curve.
+# [animation.windows_opacity]
+# enabled = true
+# curve = "spring:1,900"
+# duration_ms = 250 # For non-spring curves; a spring sets its own length.
+
+# Floating windows taper into the target supplied by the shell and unfold on restore.
+# Without a target they shrink toward the bottom center of the usable area.
+# [animation.windows_minimize]
+# enabled = true
+# curve = "easeinoutsine"
+# duration_ms = 300
+# scale = 0.5 # 1.0 fades without shrinking.
+
+# Deform a floating window like an elastic sheet during pointer resizes.
+# [animation.windows_resize]
+# physics = false
+
+# Optional live workspace reveal (see docs/user/animation.md).
+# Add the bundled effects/animation/workspace_wipe/effect.toml to your includes.
+# [animation.workspaces]
+# style = "reveal"          # Default: "slide"
+# effect = "workspace_wipe"
+# duration_ms = 300
+# curve = "easeout"
+
+# Shade over a window while a modal dialog is attached to it.
+# [animation.dialogs]
+# dim = 0.3
+
+# Darken unfocused windows, and unselected cards in the workspace and spread overviews.
+# For translucent unfocused windows, use a window rule with match.is_focused = false and opacity instead.
+# [animation.dim_unfocused]
+# dim = 0.2
+
+# Darken the output below a launcher while it is visible:
+# [[layer_rule]]
+# match.namespace = "^vicinae$"
+# dim_behind = 0.5
+# Window rules accept dim_behind too: https://docs.noctalia.dev/umbriel/window-rules-appearance/#dim-behind
+
+# Keep notifications visible locally but absent from screenshots and recordings.
+# https://docs.noctalia.dev/umbriel/layer-rules/#hide-a-layer-from-screenshots
+# [[layer_rule]]
+# match.namespace = "^noctalia-notification$"
+# block_capture = true
