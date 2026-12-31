@@ -1,5 +1,5 @@
 {self, ...}: {
-  flake.nixosModules.xfce = {pkgs, dotfilesPath, ...}: {
+  flake.nixosModules.xfce = {pkgs, ...}: {
     services.xserver = {
       enable = true;
       displayManager.lightdm = {
