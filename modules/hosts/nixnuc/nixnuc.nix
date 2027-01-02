@@ -11,6 +11,7 @@
       # Collections
       self.nixosModules.base
       self.nixosModules.workstation
+      self.nixosModules.gaming
 
       # User
       self.nixosModules.austin
