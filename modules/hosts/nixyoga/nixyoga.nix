@@ -12,6 +12,7 @@
       self.nixosModules.base
       self.nixosModules.workstation
       self.nixosModules.laptop
+      self.nixosModules.gaming
 
       # User
       self.nixosModules.austin
